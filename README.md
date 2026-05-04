@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 안녕하세요! 저는 이시우(Siwoo Lee)입니다.
+보이지 않는 곳에서 서비스의 신뢰성을 책임지는 백엔드 엔지니어를 꿈꾸고 있습니다.
 
-<!--
-**sw4796/sw4796** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧑‍💻 About Me
+- 🏫 **소속:** 동국대학교 컴퓨터공학과
+- 🌱 **관심 분야:** 백엔드 개발, 로봇/IoT 통신, 인공지능
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Interests
+- **Hardware/IoT:** 아두이노(Arduino), ESP32
+- **Software:** Java, Spring Boot, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+- 📧 **Email:** swlee4796@naver.com
